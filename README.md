@@ -48,12 +48,12 @@ Total: **2,983** lines of code across **38** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 5 | 1 | 1 | 0 | 8 |
-| last60d | 2026-10-05 | 1 | 8 | 1 | 2 | 1 | 11 |
-| 90d | 2026-09-05 | 1 | 8 | 1 | 2 | 1 | 11 |
-| last180d | 2026-06-07 | 3 | 17 | 1 | 2 | 2 | 19 |
-| 360d | 2025-12-09 | 9 | 56 | 1 | 3 | 5 | 76 |
-| last720d | 2024-12-14 | 27 | 131 | 1 | 33 | 22 | 317 |
+| 30d | 2026-11-05 | 1 | 5 | 1 | 1 | 0 | 8 |
+| last60d | 2026-10-06 | 1 | 8 | 1 | 2 | 1 | 11 |
+| 90d | 2026-09-06 | 1 | 8 | 1 | 2 | 1 | 11 |
+| last180d | 2026-06-08 | 3 | 17 | 1 | 2 | 2 | 19 |
+| 360d | 2025-12-10 | 9 | 56 | 1 | 3 | 5 | 76 |
+| last720d | 2024-12-15 | 27 | 131 | 1 | 33 | 22 | 317 |
 
 ## Release assets
 
@@ -80,14 +80,6 @@ Total: **2,983** lines of code across **38** files in the top 5 languages.
 | [pkgx-2.11.1+windows+x86-64.zip](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+windows+x86-64.zip) | 4.3 MiB | `native/win/x64` |
 | [pkgx-2.11.1.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1.tar.xz) | 177.4 KiB | `other` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/pkgx). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.11.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for pkgx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pkgx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +89,4 @@ Install metadata for pkgx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:01:29Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:44:04Z._
