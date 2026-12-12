@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3288410,
       "digest": "sha256:ec90a0ddb088c0895a63fcfc69a1c5c360304ad644012c366b8c2c72983ddf13",
-      "download_count": 82,
+      "download_count": 84,
       "created_at": "2026-11-19T23:45:08Z",
       "updated_at": "2026-11-19T23:45:09Z",
       "browser_download_url": "https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1%2Bdarwin%2Baarch64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2212840,
       "digest": "sha256:7e58b0a5e0407be33fcc5a04f6c4e5d71c8b6d09f4b85e03387cb5183122a6bf",
-      "download_count": 59,
+      "download_count": 61,
       "created_at": "2026-11-19T23:45:08Z",
       "updated_at": "2026-11-19T23:45:09Z",
       "browser_download_url": "https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1%2Bdarwin%2Baarch64.tar.xz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:52a398d9568e0fb344d8885ca5d455290ad49df4075c92e2e084ae47c9f5f348",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-11-19T23:45:08Z",
       "updated_at": "2026-11-19T23:45:09Z",
       "browser_download_url": "https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1%2Bdarwin%2Baarch64.tar.xz.asc"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3638589,
       "digest": "sha256:5bff2fa0ccffa81e7db560b634a4a4ea15df6b8262ecd6b1e3900a16b46e0e18",
-      "download_count": 19,
+      "download_count": 21,
       "created_at": "2026-11-19T23:43:46Z",
       "updated_at": "2026-11-19T23:43:47Z",
       "browser_download_url": "https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1%2Bdarwin%2Bx86-64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3003332,
       "digest": "sha256:cde9a616cdaac57a56c89ef50cf2db0d3b2afe6ed01e37bcbda743306f2218f9",
-      "download_count": 66,
+      "download_count": 72,
       "created_at": "2026-11-19T23:44:45Z",
       "updated_at": "2026-11-19T23:44:46Z",
       "browser_download_url": "https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1%2Blinux%2Baarch64.tar.xz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 4475937,
       "digest": "sha256:8ef2c4e8fab3b44472c9e2d9c1956430963caa4a7ab7d069a6a2af548d6e060a",
-      "download_count": 119,
+      "download_count": 120,
       "created_at": "2026-11-19T23:44:41Z",
       "updated_at": "2026-11-19T23:44:41Z",
       "browser_download_url": "https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1%2Blinux%2Bx86-64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 3305116,
       "digest": "sha256:afa6d73db10c0a383fe4eb238cab3cf8b9434195b8bb782eae1a74496c2405da",
-      "download_count": 767,
+      "download_count": 780,
       "created_at": "2026-11-19T23:44:41Z",
       "updated_at": "2026-11-19T23:44:41Z",
       "browser_download_url": "https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1%2Blinux%2Bx86-64.tar.xz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 4492678,
       "digest": "sha256:6804ea404ce409e1f087839ea83caabb1405c493c46a43d0faa13b3b31b8eeb9",
-      "download_count": 33,
+      "download_count": 41,
       "created_at": "2026-11-19T23:46:49Z",
       "updated_at": "2026-11-19T23:46:49Z",
       "browser_download_url": "https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1%2Bwindows%2Bx86-64.zip"
