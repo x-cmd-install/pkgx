@@ -33,27 +33,27 @@ Total: **2,983** lines of code across **38** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.11.1` (2026-11-20)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-13
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 9,940 · **Forks**: 1,390 · **Open issues**: 467 · **Contributors**: 64
+- **Stars**: 9,940 · **Forks**: 1,389 · **Open issues**: 467 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 236 · **Merged PRs**: 468 · **Open PRs**: 1 · **Closed issues**: 435 · **Open issues**: 32 · **Commits**: 1347
+- **Releases**: 236 · **Merged PRs**: 470 · **Open PRs**: 0 · **Closed issues**: 435 · **Open issues**: 32 · **Commits**: 1351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 6 | 1 | 1 | 0 | 9 |
-| last60d | 2026-10-13 | 1 | 8 | 1 | 1 | 1 | 11 |
-| 90d | 2026-09-13 | 1 | 9 | 1 | 2 | 1 | 12 |
-| last180d | 2026-06-15 | 3 | 18 | 1 | 2 | 2 | 20 |
-| 360d | 2025-12-17 | 9 | 57 | 1 | 3 | 5 | 77 |
-| last720d | 2024-12-22 | 27 | 132 | 1 | 32 | 21 | 319 |
+| 30d | 2026-11-13 | 1 | 8 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-14 | 1 | 10 | 0 | 1 | 0 | 13 |
+| 90d | 2026-09-14 | 1 | 11 | 0 | 2 | 1 | 14 |
+| last180d | 2026-06-16 | 3 | 20 | 0 | 2 | 2 | 21 |
+| 360d | 2025-12-18 | 9 | 59 | 0 | 3 | 5 | 79 |
+| last720d | 2024-12-23 | 27 | 134 | 0 | 31 | 21 | 323 |
 
 ## Release assets
 
@@ -80,14 +80,6 @@ Total: **2,983** lines of code across **38** files in the top 5 languages.
 | [pkgx-2.11.1+windows+x86-64.zip](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+windows+x86-64.zip) | 4.3 MiB | `native/win/x64` |
 | [pkgx-2.11.1.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1.tar.xz) | 177.4 KiB | `other` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/pkgx). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.11.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for pkgx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pkgx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +89,4 @@ Install metadata for pkgx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:02:01Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:19:35Z._
