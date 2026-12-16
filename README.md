@@ -48,12 +48,12 @@ Total: **2,983** lines of code across **38** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 9 | 0 | 1 | 0 | 4 |
-| last60d | 2026-10-16 | 1 | 11 | 0 | 1 | 0 | 14 |
-| 90d | 2026-09-16 | 1 | 12 | 0 | 2 | 1 | 15 |
-| last180d | 2026-06-18 | 3 | 21 | 0 | 2 | 2 | 22 |
-| 360d | 2025-12-20 | 9 | 60 | 0 | 3 | 5 | 80 |
-| last720d | 2024-12-25 | 27 | 135 | 0 | 31 | 21 | 325 |
+| 30d | 2026-11-16 | 1 | 8 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-17 | 1 | 11 | 0 | 1 | 0 | 14 |
+| 90d | 2026-09-17 | 1 | 12 | 0 | 2 | 1 | 15 |
+| last180d | 2026-06-19 | 3 | 21 | 0 | 2 | 2 | 22 |
+| 360d | 2025-12-21 | 9 | 60 | 0 | 3 | 5 | 80 |
+| last720d | 2024-12-26 | 27 | 135 | 0 | 31 | 21 | 325 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for pkgx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:34:22Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:42:47Z._
