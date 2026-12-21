@@ -38,7 +38,7 @@ Total: **2,983** lines of code across **38** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,944 · **Forks**: 1,388 · **Open issues**: 467 · **Contributors**: 65
+- **Stars**: 9,946 · **Forks**: 1,388 · **Open issues**: 467 · **Contributors**: 65
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **2,983** lines of code across **38** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 4 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-21 | 1 | 11 | 0 | 1 | 0 | 14 |
-| 90d | 2026-09-21 | 1 | 12 | 0 | 2 | 1 | 15 |
-| last180d | 2026-06-23 | 3 | 20 | 0 | 2 | 2 | 22 |
-| 360d | 2025-12-25 | 9 | 60 | 0 | 3 | 5 | 80 |
-| last720d | 2024-12-30 | 27 | 135 | 0 | 31 | 21 | 325 |
+| 30d | 2026-11-21 | 0 | 4 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-22 | 1 | 11 | 0 | 1 | 0 | 13 |
+| 90d | 2026-09-22 | 1 | 12 | 0 | 2 | 1 | 15 |
+| last180d | 2026-06-24 | 3 | 20 | 0 | 2 | 2 | 22 |
+| 360d | 2025-12-26 | 9 | 60 | 0 | 3 | 5 | 80 |
+| last720d | 2024-12-31 | 27 | 134 | 0 | 31 | 21 | 325 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for pkgx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:49:16Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:23:44Z._
