@@ -33,7 +33,7 @@ x install pkgx
 ## 发布
 
 - **最新版本**: `v2.11.1` (2026-11-20)
-- **最近提交**: 2026-12-14
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 20 个
 
 ## 流行度
@@ -42,18 +42,18 @@ x install pkgx
 
 ## 累计统计
 
-- **发布数**: 236 · **已合并 PR**: 471 · **开放 PR**: 0 · **已关闭 issue**: 435 · **开放 issue**: 32 · **提交数**: 1353
+- **发布数**: 236 · **已合并 PR**: 472 · **开放 PR**: 0 · **已关闭 issue**: 435 · **开放 issue**: 32 · **提交数**: 1355
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 4 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-22 | 1 | 11 | 0 | 1 | 0 | 13 |
-| 90d | 2026-09-22 | 1 | 12 | 0 | 2 | 1 | 15 |
-| last180d | 2026-06-24 | 3 | 20 | 0 | 2 | 2 | 22 |
-| 360d | 2025-12-26 | 9 | 60 | 0 | 3 | 5 | 80 |
-| last720d | 2024-12-31 | 27 | 134 | 0 | 31 | 21 | 325 |
+| 30d | 2026-11-22 | 0 | 5 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-23 | 1 | 12 | 0 | 1 | 0 | 14 |
+| 90d | 2026-09-23 | 1 | 13 | 0 | 2 | 1 | 16 |
+| last180d | 2026-06-25 | 3 | 21 | 0 | 2 | 2 | 23 |
+| 360d | 2025-12-27 | 9 | 61 | 0 | 3 | 5 | 81 |
+| last720d | 2025-01-01 | 27 | 135 | 0 | 31 | 21 | 326 |
 
 ## Release 资产
 
@@ -80,14 +80,6 @@ x install pkgx
 | [pkgx-2.11.1+windows+x86-64.zip](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+windows+x86-64.zip) | 4.3 MiB | `native/win/x64` |
 | [pkgx-2.11.1.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1.tar.xz) | 177.4 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/pkgx) 上共有 **5** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.11.1` | ✅ latest |
-
 ## 改进这些数据
 
 pkgx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pkgx` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -97,4 +89,4 @@ pkgx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:23:45Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:41:02Z._
