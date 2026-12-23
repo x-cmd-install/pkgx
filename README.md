@@ -14,11 +14,11 @@ x install pkgx
 
 ## Code insight
 
-Total: **2,983** lines of code across **38** files in the top 5 languages.
+Total: **3,044** lines of code across **38** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,816 | 99 | 392 | 32 |
+| Rust | 2,877 | 104 | 400 | 32 |
 | Toml | 69 | 2 | 8 | 3 |
 | Sh | 49 | 2 | 15 | 1 |
 | Python | 43 | 5 | 9 | 1 |
@@ -32,8 +32,8 @@ Total: **2,983** lines of code across **38** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.11.1` (2026-11-20)
-- **Last commit**: 2026-12-21
+- **Latest**: `v2.11.2` (2026-12-23)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 20
 
 ## Popularity
@@ -42,43 +42,43 @@ Total: **2,983** lines of code across **38** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 236 · **Merged PRs**: 472 · **Open PRs**: 0 · **Closed issues**: 435 · **Open issues**: 32 · **Commits**: 1355
+- **Releases**: 237 · **Merged PRs**: 475 · **Open PRs**: 0 · **Closed issues**: 437 · **Open issues**: 30 · **Commits**: 1363
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 5 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-23 | 1 | 12 | 0 | 1 | 0 | 14 |
-| 90d | 2026-09-23 | 1 | 13 | 0 | 2 | 1 | 16 |
-| last180d | 2026-06-25 | 3 | 21 | 0 | 2 | 2 | 23 |
-| 360d | 2025-12-27 | 9 | 61 | 0 | 3 | 5 | 81 |
-| last720d | 2025-01-01 | 27 | 135 | 0 | 31 | 21 | 326 |
+| 30d | 2026-11-23 | 1 | 8 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-24 | 2 | 15 | 0 | 1 | 0 | 19 |
+| 90d | 2026-09-24 | 2 | 16 | 0 | 2 | 1 | 21 |
+| last180d | 2026-06-26 | 4 | 24 | 0 | 3 | 1 | 28 |
+| 360d | 2025-12-28 | 10 | 64 | 0 | 4 | 4 | 86 |
+| last720d | 2025-01-02 | 28 | 138 | 0 | 33 | 19 | 334 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [pkgx-2.11.1+darwin+aarch64.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+darwin+aarch64.tar.gz) | 3.1 MiB | `native/darwin/arm64` |
-| [pkgx-2.11.1+darwin+aarch64.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+darwin+aarch64.tar.xz) | 2.1 MiB | `native/darwin/arm64` |
-| [pkgx-2.11.1+darwin+aarch64.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+darwin+aarch64.tar.xz.asc) | 833 B | `native/darwin/arm64` |
-| [pkgx-2.11.1+darwin+x86-64.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+darwin+x86-64.tar.gz) | 3.5 MiB | `native/darwin/x64` |
-| [pkgx-2.11.1+darwin+x86-64.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+darwin+x86-64.tar.xz) | 2.5 MiB | `native/darwin/x64` |
-| [pkgx-2.11.1+darwin+x86-64.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+darwin+x86-64.tar.xz.asc) | 833 B | `native/darwin/x64` |
-| [pkgx-2.11.1+linux+aarch64-musl.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+aarch64-musl.tar.gz) | 4.2 MiB | `native/linux/arm64/musl` |
-| [pkgx-2.11.1+linux+aarch64-musl.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+aarch64-musl.tar.xz) | 2.9 MiB | `native/linux/arm64/musl` |
-| [pkgx-2.11.1+linux+aarch64-musl.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+aarch64-musl.tar.xz.asc) | 833 B | `native/linux/arm64/musl` |
-| [pkgx-2.11.1+linux+aarch64.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+aarch64.tar.gz) | 4.2 MiB | `native/linux/arm64` |
-| [pkgx-2.11.1+linux+aarch64.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+aarch64.tar.xz) | 2.9 MiB | `native/linux/arm64` |
-| [pkgx-2.11.1+linux+aarch64.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+aarch64.tar.xz.asc) | 833 B | `native/linux/arm64` |
-| [pkgx-2.11.1+linux+x86-64-musl.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+x86-64-musl.tar.gz) | 4.7 MiB | `native/unknown` |
-| [pkgx-2.11.1+linux+x86-64-musl.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+x86-64-musl.tar.xz) | 3.5 MiB | `other` |
-| [pkgx-2.11.1+linux+x86-64-musl.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+x86-64-musl.tar.xz.asc) | 833 B | `other` |
-| [pkgx-2.11.1+linux+x86-64.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+x86-64.tar.gz) | 4.3 MiB | `native/unknown` |
-| [pkgx-2.11.1+linux+x86-64.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+x86-64.tar.xz) | 3.2 MiB | `other` |
-| [pkgx-2.11.1+linux+x86-64.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+linux+x86-64.tar.xz.asc) | 833 B | `other` |
-| [pkgx-2.11.1+windows+x86-64.zip](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1+windows+x86-64.zip) | 4.3 MiB | `native/win/x64` |
-| [pkgx-2.11.1.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.1/pkgx-2.11.1.tar.xz) | 177.4 KiB | `other` |
+| [pkgx-2.11.2+darwin+aarch64.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+darwin+aarch64.tar.gz) | 3.1 MiB | `native/darwin/arm64` |
+| [pkgx-2.11.2+darwin+aarch64.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+darwin+aarch64.tar.xz) | 2.1 MiB | `native/darwin/arm64` |
+| [pkgx-2.11.2+darwin+aarch64.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+darwin+aarch64.tar.xz.asc) | 833 B | `native/darwin/arm64` |
+| [pkgx-2.11.2+darwin+x86-64.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+darwin+x86-64.tar.gz) | 3.5 MiB | `native/darwin/x64` |
+| [pkgx-2.11.2+darwin+x86-64.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+darwin+x86-64.tar.xz) | 2.5 MiB | `native/darwin/x64` |
+| [pkgx-2.11.2+darwin+x86-64.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+darwin+x86-64.tar.xz.asc) | 833 B | `native/darwin/x64` |
+| [pkgx-2.11.2+linux+aarch64-musl.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+aarch64-musl.tar.gz) | 4.2 MiB | `native/linux/arm64/musl` |
+| [pkgx-2.11.2+linux+aarch64-musl.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+aarch64-musl.tar.xz) | 3.0 MiB | `native/linux/arm64/musl` |
+| [pkgx-2.11.2+linux+aarch64-musl.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+aarch64-musl.tar.xz.asc) | 833 B | `native/linux/arm64/musl` |
+| [pkgx-2.11.2+linux+aarch64.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+aarch64.tar.gz) | 4.2 MiB | `native/linux/arm64` |
+| [pkgx-2.11.2+linux+aarch64.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+aarch64.tar.xz) | 2.9 MiB | `native/linux/arm64` |
+| [pkgx-2.11.2+linux+aarch64.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+aarch64.tar.xz.asc) | 833 B | `native/linux/arm64` |
+| [pkgx-2.11.2+linux+x86-64-musl.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+x86-64-musl.tar.gz) | 4.7 MiB | `native/unknown` |
+| [pkgx-2.11.2+linux+x86-64-musl.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+x86-64-musl.tar.xz) | 3.5 MiB | `other` |
+| [pkgx-2.11.2+linux+x86-64-musl.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+x86-64-musl.tar.xz.asc) | 833 B | `other` |
+| [pkgx-2.11.2+linux+x86-64.tar.gz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+x86-64.tar.gz) | 4.3 MiB | `native/unknown` |
+| [pkgx-2.11.2+linux+x86-64.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+x86-64.tar.xz) | 3.2 MiB | `other` |
+| [pkgx-2.11.2+linux+x86-64.tar.xz.asc](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+linux+x86-64.tar.xz.asc) | 833 B | `other` |
+| [pkgx-2.11.2+windows+x86-64.zip](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2+windows+x86-64.zip) | 4.3 MiB | `native/win/x64` |
+| [pkgx-2.11.2.tar.xz](https://github.com/pkgxdev/pkgx/releases/download/v2.11.2/pkgx-2.11.2.tar.xz) | 178.9 KiB | `other` |
 
 ## Improve this data
 
@@ -89,4 +89,4 @@ Install metadata for pkgx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:40:59Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:51:31Z._
